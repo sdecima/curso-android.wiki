@@ -1,0 +1,26 @@
+Les dejo varios recursos sobre Java para los que quieran profundizar en el lenguaje.
+
+Les recuerdo que la versión actual de Android (API 19) trabaja con una VM compatible con Java 1.6 (Java SE 6). Libros que hablen de características nuevas del lenguaje en la versión 7 no funcionan en Android.
+
+# Tutorial Oficial de Java (en Inglés)
+http://docs.oracle.com/javase/tutorial/  
+En mi opinión uno de los mejores recursos para aprender Java, además está organizado tipo referencia de manera que uno puede leer sólo el tema que le interesa aprender.
+
+# Libros
+Libros que son excelentes de Java, y la mayoría de los temas funciona perfectamente en Android:
+
+### Thinking in Java 3ra edición  
+e-book Inglés (gratuito):  http://www.mindview.net/Books/TIJ/  
+Inglés: ISBN: 0131872486  
+Español: ISBN: 8489660344  
+
+### Java 2 Bible  
+Inglés:  ISBN: 0764546325  
+Español: ISBN 8441510377
+
+### Just Java  
+Inglés: ISBN: 0131482114
+
+# Tutoriales, cursos online y artículos útiles
+Además les dejo este link con unos cuantos tutoriales en español:
+http://www.josedomingo.org/web/course/view.php?id=4
