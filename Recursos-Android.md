@@ -45,3 +45,11 @@ http://www.paratuandroid.com/Desarrollo/como-empezar-a-desarrollar-aplicaciones-
 
 Inglés - Libros Open Source sobre Android (gratuitos u online)  
 http://www.elandroidelibre.com/2011/11/los-libros-open-source-sobre-android.html
+
+# Herramientas Online
+### Codenvy - IDE Online para Android (entre otras plataformas).
+https://codenvy.com/  
+Es una herramienta similar a Eclipse pero muy básica, sin editores visuales de los XML, que permite tener crear una aplicación totalmente en la web en el sitio. Es gratis para proyectos públicos.
+
+### Manymo - Emuladores Android online
+https://www.manymo.com/  
