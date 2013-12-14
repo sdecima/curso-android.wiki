@@ -53,3 +53,11 @@ Es una herramienta similar a Eclipse pero muy básica, sin editores visuales de 
 
 ### Manymo - Emuladores Android online
 https://www.manymo.com/  
+
+# Otras Herramientas
+### SQLite Administrator
+http://sqliteadmin.orbmu2k.de/  
+Es una herramienta para poder trabajar con archivos de base de datos SQLite en Windows.
+
+### Listado de herramientas para trabajar con SQLite
+http://www.sqlite.org/cvstrac/wiki?p=ManagementTools  
