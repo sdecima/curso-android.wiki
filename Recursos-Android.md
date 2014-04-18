@@ -54,6 +54,10 @@ Es una herramienta similar a Eclipse pero muy básica, sin editores visuales de 
 ### Manymo - Emuladores Android online
 https://www.manymo.com/  
 
+### Dispositivos Android Intel para Testing gratis en AppThwack
+https://appthwack.com/  
+http://blog.appthwack.com/free-app-testing-on-intel-devices/  
+
 # Otras Herramientas
 ### SQLite Administrator
 http://sqliteadmin.orbmu2k.de/  
