@@ -46,6 +46,9 @@ http://www.paratuandroid.com/Desarrollo/como-empezar-a-desarrollar-aplicaciones-
 Inglés - Libros Open Source sobre Android (gratuitos u online)  
 http://www.elandroidelibre.com/2011/11/los-libros-open-source-sobre-android.html
 
+Inglés - Tutoriales varios  
+http://www.creativebloq.com/app-design/how-build-app-tutorials-12121473
+
 # Herramientas Online
 ### Codenvy - IDE Online para Android (entre otras plataformas).
 https://codenvy.com/  
