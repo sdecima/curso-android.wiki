@@ -26,8 +26,13 @@ Español: ISBN 8441510377
 ### Just Java  
 Inglés: ISBN: 0131482114
 
-# Tutoriales, cursos online y artículos útiles
-Muy buen sitio online (en Inglés) para aprender Java escribiendo código online y viendo el resultado: http://www.learnjavaonline.org/
+# Tutoriales en Español
+http://www.redeszone.net/curso-java-online-recopilacion-de-articulos/
 
 Además les dejo este link con unos cuantos tutoriales en español:
 http://www.josedomingo.org/web/course/view.php?id=4
+
+Curso online en video: https://www.youtube.com/playlist?list=PL4D956E5314B9C253
+
+# Otros tutoriales, cursos online y artículos útiles
+Muy buen sitio online (en Inglés) para aprender Java escribiendo código online y viendo el resultado: http://www.learnjavaonline.org/
