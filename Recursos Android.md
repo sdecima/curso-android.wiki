@@ -71,3 +71,6 @@ http://www.sqlite.org/cvstrac/wiki?p=ManagementTools
 
 ### Andy the Android Emulator for Desktop
 http://www.andyroid.net/  
+
+### Genymotion
+http://www.genymotion.com/  
