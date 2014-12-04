@@ -16,3 +16,5 @@ Simple XML | framework de serialization y configuration de XML de alto rendimien
 Gson | Librería para convertir objetos Java en su representación JSON (y viceversa) | https://code.google.com/p/google-gson/
 Crashlytics | Solución de reporte de errores (tildadas, excepciones, etc.) | www.crashlytics.com
 Bugsnag | Monitor de errors de aplicaciones | https://bugsnag.com/
+Picasso | Librería de descarga y cache de imágenes para Android | http://square.github.io/picasso/
+Universal Image Loader | Librería de descarga y cache de imágenes para Android | https://github.com/nostra13/Android-Universal-Image-Loader
