@@ -8,6 +8,7 @@ Retrofit | Un cliente REST type-safe para Android y Java | http://square.github.
 Volley | Librería HTTP para simplificar y acelerar la conectividad. Es parte del AOSP. | http://developer.android.com/training/volley/index.html
 ORM Lite | ORM liviano, permite persistir objetos Java en bases de datos SQL (como SQLite) | http://ormlite.com/
 ActiveAndroid | ORM siguiendo el patrón Active Record | http://www.activeandroid.com/
+greenDAO | Librería ORM liviana y rápida para mapear objetos a bases de datos SQLite | http://greendao-orm.com/
 ActionBarSherlock | Extensión de la librería de soporte para facilitar el uso de ActionBar's en todas las versiones de Android. **Nota:** incluyo esta librería ya que es muy usada en proyecto viejos, actualmente conviene usar la librería de soporte oficial | http://actionbarsherlock.com/
 NineOldAndroids | librería para utilizar la API de animación de Android 3.0 en todas las versiones desde la 1.0 | http://nineoldandroids.com/
 AndroidAnnotations | framework que trata de simplificar el código de Android (particularmente de las Activity's) | http://androidannotations.org/
