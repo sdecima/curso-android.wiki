@@ -5,6 +5,7 @@ Nombre  | Descripción | URL
 Spring for Android | Extensión del Framework Spring que apunta a simplificar el desarrollo de aplicaciones Android nativas. Incluye un cliente Rest y soporte para Auth. | http://projects.spring.io/spring-android/
 OkHttp   | Un cliente HTTP y SPDY para aplicaciones Android y Java | http://square.github.io/okhttp/
 Retrofit | Un cliente REST type-safe para Android y Java | http://square.github.io/retrofit/
+Volley | Librería HTTP para simplificar y acelerar la conectividad. Es parte del AOSP. | http://developer.android.com/training/volley/index.html
 ORM Lite | ORM liviano, permite persistir objetos Java en bases de datos SQL (como SQLite) | http://ormlite.com/
 ActiveAndroid | ORM siguiendo el patrón Active Record | http://www.activeandroid.com/
 ActionBarSherlock | Extensión de la librería de soporte para facilitar el uso de ActionBar's en todas las versiones de Android. **Nota:** incluyo esta librería ya que es muy usada en proyecto viejos, actualmente conviene usar la librería de soporte oficial | http://actionbarsherlock.com/
