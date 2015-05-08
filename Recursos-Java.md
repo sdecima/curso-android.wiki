@@ -1,6 +1,7 @@
 Les dejo varios recursos sobre Java para los que quieran profundizar en el lenguaje.
 
-Les recuerdo que la versión actual de Android (API 19) trabaja con una VM compatible con Java 1.6 (Java SE 6). Libros que hablen de características nuevas del lenguaje en la versión 7 no funcionan en Android.
+Les recuerdo que Android trabaja con una VM compatible con Java 1.6 (Java SE 6).  A partir de la API 19 y Android Studio se soporta Java 1.7 (Java SE 7) pero algunas características (como try-with-resources) sólo funcionaran a partir de API 19 y no son compatibles para atrás (aunque la mayoría funciona en todas las versiones).
+Libros que hablen de características nuevas del lenguaje en la versión 8 no funcionan en Android.
 
 # Tutoriales Oficiales de Java (en Inglés)
 http://docs.oracle.com/javase/tutorial/  
