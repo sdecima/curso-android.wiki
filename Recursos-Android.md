@@ -73,6 +73,14 @@ https://www.youtube.com/user/slidenerd
 https://android-ui-utils.googlecode.com/hg/asset-studio/dist/index.html  
 (Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
 
+### Íconos para Material Design
+http://materialdesignicons.com/  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
+
+### Conversor/calculadora dp<->px
+http://labs.rampinteractive.co.uk/android_dp_px_calculator/  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
+
 
 # Otras Herramientas
 ### SQLite Administrator
