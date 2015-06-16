@@ -18,3 +18,4 @@ Crashlytics | Solución de reporte de errores (tildadas, excepciones, etc.) | ww
 Bugsnag | Monitor de errors de aplicaciones | https://bugsnag.com/
 Picasso | Librería de descarga y cache de imágenes para Android | http://square.github.io/picasso/
 Universal Image Loader | Librería de descarga y cache de imágenes para Android | https://github.com/nostra13/Android-Universal-Image-Loader
+Graph View | Librería para crear distintos tipos de gráficos (muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte) | https://github.com/jjoe64/GraphView
