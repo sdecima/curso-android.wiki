@@ -61,6 +61,19 @@ https://www.manymo.com/
 https://appthwack.com/  
 http://blog.appthwack.com/free-app-testing-on-intel-devices/  
 
+### Sitio Web con librerías de todo tipo
+https://android-arsenal.com/  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
+
+### Canal de youtube con tutoriales varios
+https://www.youtube.com/user/slidenerd  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
+
+### Utilidades para generar drawables (o mipmaps) para aplicaciones que se adapten a distintos tamaños de pantalla y orientaciones
+https://android-ui-utils.googlecode.com/hg/asset-studio/dist/index.html  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
+
+
 # Otras Herramientas
 ### SQLite Administrator
 http://sqliteadmin.orbmu2k.de/  
@@ -74,3 +87,7 @@ http://www.andyroid.net/
 
 ### Genymotion
 http://www.genymotion.com/  
+
+### App para ver mensajes de debugging en dispositivos Android rooteados, extremadamente útil cuando no podemos hacer debugging por USB.
+https://play.google.com/store/apps/details?id=com.nolanlawson.logcat  
+(Muchas gracias a [@martinchodev](https://github.com/martinchodev) por el aporte).
